@@ -68,13 +68,5 @@ public class ProductController {
 
 
 
-    @DeleteMapping("/{id}")
-    public ApiResponse<String> delete(
-            @PathVariable Long id
-    ) {
 
-        productService.softDelete(id);
-
-        return ApiResponse.success("Xóa thành công");
-    }
 }
